@@ -47,4 +47,4 @@ All notebooks are in `src/` and run on Google Colab (GPU), reading the dataset z
 The datasets are generated with [unhealthy-dataset-generator](https://github.com/merojosa/unhealthy-dataset-generator):
 
 - `binary-dataset.zip`: `ad/`, `non_ad/` and `groups.csv`.
-- `tip-multiclass-dataset.zip`: `images/` and `tip_multiclass_dataset.csv`.
+- `tip-multiclass-dataset.zip`: `images/` and `tip_multiclass_dataset.csv`, plus optional train-only augmentation (`augmented/` + `tip_multiclass_augmented.csv`). The CNN and KNN multi-class notebooks add the augmented copies to the train split (`USE_AUGMENTATION = True`); CLIP is zero-shot and does not train.
